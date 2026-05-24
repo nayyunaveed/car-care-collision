@@ -1,0 +1,6 @@
+{
+  "name": "Car Care Collision",
+  "description": "Fully responsive car repairs system for Car Care Collision, providing professional detailing, engine diagnostics, and body painting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
